@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - Design.com</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+
+    <style>
+        .card-img-wrapper {
+            position: relative;
+        }
+
+        .badge-offer {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            z-index: 10;
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .card-img-top {
+            width: 100%;
+            height: 300px;
+            object-fit: contain;
+            padding: 15px;
+            background-color: #fff;
+        }
+
+
+        .card-img-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            background-color: #fff;
+        }
+    </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold bg-dark text-white px-3 py-1 rounded" href="index.html">
+                <i class="bi bi-palette-fill fs-5 me-2"></i>
+                DESIGN.COM
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Más</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                            <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+
+        <h1 class="text-center mb-4 display-5">Nuestros Productos</h1>
+
+        <ul class="nav nav-tabs mb-4" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="ropa-tab" data-bs-toggle="tab" data-bs-target="#ropa" type="button"
+                    role="tab">Ropa</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tecno-tab" data-bs-toggle="tab" data-bs-target="#tecnologia" type="button"
+                    role="tab">Tecnología</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="novedad-tab" data-bs-toggle="tab" data-bs-target="#novedad" type="button"
+                    role="tab">
+                    Novedad <span class="badge text-bg-warning ms-1">New</span>
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="myTabContent">
+
+            <div class="tab-pane fade show active" id="ropa" role="tabpanel">
+                <h4 class="mb-3 text-secondary">Categoría Ropa</h4>
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-img-wrapper">
+                                <span class="badge bg-danger badge-offer">Oferta -20%</span>
+                                <img src="imagenes/camiseta_1.jpg" class="card-img-top" alt="Ropa 1">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Camiseta de hombre</h5>
+                                <p class="card-text text-muted small">Algodón 100% con un diseño minimalista.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <button class="btn btn-primary btn-sm" data-bs-toggle="tooltip"
+                                        data-bs-placement="bottom" data-bs-title="Disponible en tallas S, M, L, XL">
+                                        <i class="bi bi-rulers"></i> Ver tallas
+                                    </button>
+                                    <button class="btn btn-outline-secondary btn-sm">Envío?</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-img-wrapper">
+                                <span class="badge bg-danger badge-offer">Oferta -15%</span>
+                                <img src="imagenes/camiseta_2.jpg" class="card-img-top" alt="Ropa 2">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Camiseta de mujer</h5>
+                                <p class="card-text text-muted small">Diseño ergonómico y tela transpirable.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <button class="btn btn-primary btn-sm" data-bs-toggle="tooltip"
+                                        data-bs-placement="bottom" data-bs-title="Disponible en tallas XS, S, M">
+                                        <i class="bi bi-rulers"></i> Ver tallas
+                                    </button>
+                                    <button class="btn btn-outline-secondary btn-sm">Envío?</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-img-wrapper">
+                                <span class="badge bg-danger badge-offer">Oferta -10%</span>
+                                <img src="imagenes/camiseta_3.jpg" class="card-img-top" alt="Ropa 3">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Camiseta de niño</h5>
+                                <p class="card-text text-muted small">Material hipoalergénico y resistente.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <button class="btn btn-primary btn-sm" data-bs-toggle="tooltip"
+                                        data-bs-placement="bottom" data-bs-title="Tallas 4, 6, 8, 10">
+                                        <i class="bi bi-rulers"></i> Ver tallas
+                                    </button>
+                                    <button class="btn btn-outline-secondary btn-sm">Envío?</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="tecnologia" role="tabpanel">
+                <h4 class="mb-3 text-secondary">Categoría Tecnología</h4>
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="p-4 text-center">
+                                <img src="imagenes/laptopa16.webp" class="img-fluid" alt="Laptop 1">
+                            </div>
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Laptop HP</h5>
+                                <p class="card-text small">Máximo rendimiento para desarrolladores.</p>
+                                <button class="btn btn-success btn-sm" data-bs-toggle="tooltip"
+                                    data-bs-placement="bottom" data-bs-title="16GB RAM, 512GB SSD, Ryzen 7">
+                                    Ver Especificaciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="p-4 text-center">
+                                <img src="imagenes/laptopa15.webp" class="img-fluid" alt="Laptop 2">
+                            </div>
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Laptop ACER</h5>
+                                <p class="card-text small">Potencia gráfica para diseño y juegos.</p>
+                                <button class="btn btn-success btn-sm" data-bs-toggle="tooltip"
+                                    data-bs-placement="bottom" data-bs-title="32GB RAM, 1TB SSD, RTX 4060">
+                                    Ver Especificaciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="p-4 text-center">
+                                <img src="imagenes/laptop_3.webp" class="img-fluid" alt="Laptop 3">
+                            </div>
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Laptop APPLE</h5>
+                                <p class="card-text small">Ecosistema optimizado y pantalla retina.</p>
+                                <button class="btn btn-success btn-sm" data-bs-toggle="tooltip"
+                                    data-bs-placement="bottom" data-bs-title="Chip M3, 16GB Unificada, 512GB">
+                                    Ver Especificaciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="novedad" role="tabpanel">
+                <div class="alert alert-info mt-3">
+                    Próximamente nuevos productos...
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-3 mt-auto">
+        <div class="container">
+
+            <div class="text-center small mb-2">
+                Evaluación Integral ISIL © 2025-II
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-12 col-md-6 text-center text-md-start small">
+                    Curso de Diseño y Desarrollo Web
+                </div>
+
+                <div
+                    class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end gap-3 fs-5 mt-2 mt-md-0">
+                    <a href="https://www.instagram.com/freakplanet_studios/" target="_blank" class="text-white">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@FreakPlanetStudios" target="_blank" class="text-white">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@freakplanetstudios" target="_blank" class="text-white">
+                        <i class="bi bi-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    </script>
+</body>
+
+</html>
